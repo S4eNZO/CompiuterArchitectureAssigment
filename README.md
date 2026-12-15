@@ -110,6 +110,16 @@ Daugiausia laiko suvartoja `MUL8` (8 iteracijos su `DAD`, `ADD`, `JNC`).
 **Karacubos algoritmas** apsimoketu tik labai dideliems N ir smarkiai padidintu koda (Knuth, 1997).
 **Vykdymo laikas emuliatoriuje.** Matavimas su didziausiais skaiciais.
 
+**Rezultatas.** `make time` su didziausiais skaiciais (N = 127 baitai, visi FF): **0,03 s** realaus laiko (0,01 s user + 0,01 s system), iskaitant Python ir SIMH paleidima.
+
+Testavimo aplinka:
+Procesorius: AMD Ryzen 7 9800X3D 8-Core Processor (8 branduoliai, x86_64)
+Operacine sistema: Ubuntu, paleista per WSL (Windows)
+Emuliatorius: SIMH AltairZ80 
+Python 3.12.3
+
+**Palyginimas.** Originaliame Altair 8800 (Intel 8080, 2 MHz) tas pats skaiciavimas (~ 11 mln. taktu) truktu apie 5,5 s, o emuliatoriuje 0,03 s, tai apie 180 kartu greiciau, net iskaitant emuliatoriaus paleidima.
+
 SIMH siuolaikiniame kompiuteryje emuliuoja desimtis ar simtus milijonu 8080 komandu per sekunde. Todel 5,5 s originale trunkantis skaiciavimas emuliatoriuje turetu uztrukti desimtasias sekundes dalis. Apibenrinant tai 10x greiciau.
 
 ## 7. Saltiniai
